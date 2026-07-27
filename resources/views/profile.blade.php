@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Profil Putra</title>
+<title>Tentang Saya | Putra</title>
 
 <style>
 
@@ -12,6 +12,7 @@
     padding:0;
     box-sizing:border-box;
     font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
 }
 
 body{
@@ -28,7 +29,7 @@ body{
 
 }
 
-/* ================= NAVBAR ================= */
+/*================ NAVBAR ================*/
 
 nav{
 
@@ -44,7 +45,10 @@ nav{
     padding:0 80px;
 
     background:rgba(0,0,0,.35);
-    backdrop-filter:blur(5px);
+
+    backdrop-filter:blur(8px);
+
+    z-index:1000;
 
 }
 
@@ -70,14 +74,14 @@ nav ul{
 
 nav ul li{
 
-    margin-left:30px;
+    margin-left:35px;
 
 }
 
 nav ul li a{
 
-    color:white;
     text-decoration:none;
+    color:white;
     transition:.3s;
 
 }
@@ -88,127 +92,63 @@ nav ul li a:hover{
 
 }
 
-/* ================= PROFILE ================= */
+/*================ HERO =================*/
 
-.container{
+.hero{
+
+    width:90%;
+    margin:auto;
 
     min-height:100vh;
 
     display:flex;
-    justify-content:center;
     align-items:center;
+    justify-content:space-between;
 
-    padding-top:100px;
-    padding-bottom:50px;
-
-}
-
-.card{
-
-    width:900px;
-
-    background:rgba(255,255,255,.10);
-
-    backdrop-filter:blur(15px);
-
-    border-radius:20px;
-
-    padding:40px;
-
-    display:flex;
-
-    gap:40px;
-
-    box-shadow:0 0 20px rgba(0,0,0,.3);
+    padding-top:90px;
 
 }
 
 .left{
 
-    width:35%;
-    text-align:center;
+    flex:1;
 
 }
 
-.left img{
+.left h3{
 
-    width:220px;
-    height:220px;
-
-    border-radius:50%;
-
-    object-fit:cover;
-
-    border:5px solid white;
+    color:#1E90FF;
+    font-size:25px;
 
 }
 
-.left h2{
+.left h1{
 
-    margin-top:20px;
-    font-size:35px;
+    font-size:70px;
+
+    margin:15px 0;
 
 }
 
 .left p{
 
-    color:#bdbdbd;
+    width:90%;
 
-}
+    color:#ddd;
 
-.right{
+    line-height:35px;
 
-    flex:1;
-
-}
-
-.right h1{
-
-    color:#1E90FF;
-    margin-bottom:20px;
-
-}
-
-.info{
-
-    margin-bottom:30px;
-
-}
-
-.info p{
-
-    margin:12px 0;
     font-size:18px;
 
 }
 
-.skill{
+.btn{
 
-    display:flex;
-    flex-wrap:wrap;
-    gap:15px;
+    margin-top:35px;
 
 }
 
-.skill span{
-
-    background:#1E90FF;
-
-    padding:10px 18px;
-
-    border-radius:30px;
-
-    font-weight:bold;
-
-}
-
-.button{
-
-    margin-top:40px;
-
-}
-
-.button a{
+.btn a{
 
     display:inline-block;
 
@@ -218,17 +158,314 @@ nav ul li a:hover{
 
     background:#1E90FF;
 
-    padding:14px 30px;
+    padding:15px 30px;
 
     border-radius:8px;
+
+    margin-right:15px;
 
     transition:.3s;
 
 }
 
-.button a:hover{
+.btn a:hover{
 
     background:#0066cc;
+
+}
+
+.right{
+
+    flex:1;
+
+    display:flex;
+    justify-content:center;
+
+}
+
+.right img{
+
+    width:380px;
+    height:380px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:8px solid rgba(255,255,255,.2);
+
+    box-shadow:0 0 30px rgba(0,0,0,.5);
+
+}
+
+/*================ SECTION =================*/
+
+section{
+
+    width:90%;
+    margin:60px auto;
+
+}
+
+.title{
+
+    text-align:center;
+
+    font-size:40px;
+
+    margin-bottom:40px;
+
+}
+
+.title span{
+
+    color:#1E90FF;
+
+}
+
+.card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 20px rgba(0,0,0,.25);
+
+}
+
+.card p{
+
+    color:#ddd;
+
+    line-height:34px;
+
+    font-size:18px;
+
+}
+
+/*================ INFORMASI =================*/
+
+.info{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+.box{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:25px;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+.box:hover{
+
+    transform:translateY(-8px);
+
+    background:rgba(30,144,255,.18);
+
+}
+
+.box h3{
+
+    color:#1E90FF;
+
+    margin-bottom:10px;
+
+}
+
+.box p{
+
+    color:#ddd;
+
+}
+
+/*================ SKILL =================*/
+
+.skill{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+
+    justify-content:center;
+
+}
+
+.skill span{
+
+    background:#1E90FF;
+
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.skill span:hover{
+
+    background:white;
+
+    color:#1E90FF;
+
+}
+
+/*================ PENDIDIKAN =================*/
+
+.timeline{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.timeline-item{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:25px;
+
+    border-left:5px solid #1E90FF;
+
+    border-radius:15px;
+
+}
+
+.timeline-item h3{
+
+    color:#1E90FF;
+
+    margin-bottom:10px;
+
+}
+
+.timeline-item p{
+
+    color:#ddd;
+
+}
+
+/*================ TUJUAN =================*/
+
+.goal{
+
+    text-align:center;
+
+}
+
+.goal p{
+
+    font-size:20px;
+
+    color:#ddd;
+
+    line-height:35px;
+
+}
+
+/*================ MOTTO =================*/
+
+.quote{
+
+    text-align:center;
+
+    font-size:28px;
+
+    font-style:italic;
+
+    color:#1E90FF;
+
+}
+
+/*================ FOOTER =================*/
+
+footer{
+
+    text-align:center;
+
+    padding:35px;
+
+    color:#ccc;
+
+}
+
+/*================ RESPONSIVE =================*/
+
+@media(max-width:900px){
+
+.hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+}
+
+.left p{
+
+    width:100%;
+
+}
+
+.right img{
+
+    width:280px;
+
+    height:280px;
+
+    margin-bottom:40px;
+
+}
+
+.info{
+
+    grid-template-columns:1fr;
+
+}
+
+nav{
+
+    padding:0 25px;
+
+}
+
+nav ul li{
+
+    margin-left:18px;
+
+}
+
+.left h1{
+
+    font-size:50px;
+
+}
 
 }
 
@@ -250,7 +487,7 @@ PORTO<span>FOLIO</span>
 
 <li><a href="/">Home</a></li>
 
-<li><a href="/profile">Profil</a></li>
+<li><a href="/profile">Tentang Saya</a></li>
 
 <li><a href="/project">Project</a></li>
 
@@ -260,73 +497,216 @@ PORTO<span>FOLIO</span>
 
 </nav>
 
-<div class="container">
-
-<div class="card">
+<div class="hero">
 
 <div class="left">
 
-<img src="{{ asset('images/profile.jpg') }}" alt="Foto Profil">
+<h3>Halo, Saya</h3>
 
-<h2>Putra</h2>
+<h1>Sri Putra Arkananta</h1>
 
-<p>Web Developer</p>
+<p>
+
+Saya adalah siswa SMK Telkom Makassar jurusan Rekayasa Perangkat Lunak yang memiliki ketertarikan dalam pengembangan website. Saya senang mempelajari teknologi baru, membangun website yang responsif, serta terus mengembangkan kemampuan di bidang Front-End maupun Back-End Development.
+
+</p>
+
+<div class="btn">
+
+<a href="/project">Lihat Project</a>
+
+<a href="/">Kembali</a>
+
+</div>
 
 </div>
 
 <div class="right">
 
-<h1>Tentang Saya</h1>
-
-<div class="info">
-
-<p><b>Nama :</b> Sri Putra Arkananta</p>
-
-<p><b>Sekolah :</b> SMK Telkom Makassar</p>
-
-<p><b>Jurusan :</b> Rekayasa Perangkat Lunak</p>
-
-<p><b>Email :</b> putra@email.com</p>
-
-<p><b>Alamat :</b> Makassar, Sulawesi Selatan</p>
+<img src="{{ asset('images/profile.jpg') }}" alt="Profile">
 
 </div>
 
-<h1>Skill</h1>
+</div>
+
+<section>
+
+<h1 class="title">Tentang <span>Saya</span></h1>
+
+<div class="card">
+
+<p>
+
+Halo! Perkenalkan, nama saya <b>Sri Putra Arkananta</b>. Saya merupakan siswa SMK Telkom Makassar jurusan Rekayasa Perangkat Lunak. Saya memiliki minat yang besar dalam dunia teknologi, khususnya pengembangan website menggunakan HTML, CSS, JavaScript, PHP, Laravel, React, dan Next.js.
+
+<br><br>
+
+Saya percaya bahwa belajar adalah proses yang tidak pernah berhenti. Karena itu saya selalu berusaha meningkatkan kemampuan dengan membuat berbagai project, mengikuti perkembangan teknologi, dan mencoba hal-hal baru dalam dunia pemrograman.
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">Informasi <span>Pribadi</span></h1>
+
+<div class="info">
+
+<div class="box">
+<h3>👤 Nama Lengkap</h3>
+<p>Sri Putra Arkananta</p>
+</div>
+
+<div class="box">
+<h3>🎂 Tanggal Lahir</h3>
+<p>15 Januari 2009</p>
+</div>
+
+<div class="box">
+<h3>🏫 Sekolah</h3>
+<p>SMK Telkom Makassar</p>
+</div>
+
+<div class="box">
+<h3>💻 Jurusan</h3>
+<p>Rekayasa Perangkat Lunak</p>
+</div>
+
+<div class="box">
+<h3>📍 Domisili</h3>
+<p>Makassar, Sulawesi Selatan</p>
+</div>
+
+<div class="box">
+<h3>📧 Email</h3>
+<p>putra.arkananta15@gmail.com</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">My <span>Skills</span></h1>
+
+<div class="card">
 
 <div class="skill">
 
 <span>HTML</span>
-
 <span>CSS</span>
-
 <span>JavaScript</span>
-
 <span>PHP</span>
-
 <span>Laravel</span>
-
 <span>React</span>
-
 <span>Next.js</span>
-
 <span>MySQL</span>
-
 <span>Git</span>
-
-</div>
-
-<div class="button">
-
-<a href="/project">Lihat Project →</a>
+<span>GitHub</span>
+<span>Figma</span>
 
 </div>
 
 </div>
 
+</section>
+
+<section>
+
+<h1 class="title">Riwayat <span>Pendidikan</span></h1>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<h3>SMPN 1 Sungguminasa</h3>
+
+<p><b>2021 - 2024</b></p>
+
+
+
+<p>
+
+Menempuh pendidikan di SMPN 1 Sungguminasa serta mengembangkan minat di bidang teknologi dan komputer yang
+menjadi bekal untuk melanjutkan ke jurusan Rekayasa Perangkat Lunak.
+
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>SMK Telkom Makassar</h3>
+
+<p><b>2024 - 2027</b></p>
+
+<p>
+
+Menempuh pendidikan di jurusan Rekayasa Perangkat Lunak dengan fokus pada
+pengembangan website, basis data, UI/UX, dan teknologi web modern.
+
+</p>
+
 </div>
 
 </div>
+
+</section>
+
+<section>
+
+<h1 class="title">Tujuan <span>Saya</span></h1>
+
+<div class="card goal">
+
+<p>
+
+Saya ingin menjadi seorang <b>Full Stack Web Developer</b>
+yang mampu membangun website modern, responsif,
+dan bermanfaat bagi banyak orang.
+
+Saya juga ingin terus meningkatkan kemampuan
+dengan mempelajari teknologi terbaru
+serta memperbanyak pengalaman melalui berbagai project.
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h1 class="title">My <span>Motto</span></h1>
+
+<div class="card">
+
+<p class="quote">
+
+"Lebih baik jadi cupu,<br>
+Daripada jadi cepu."<br>
+
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Putra Portfolio • Made with Laravel
+
+</p>
+
+</footer>
 
 </body>
+
 </html>

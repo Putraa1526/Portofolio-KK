@@ -253,8 +253,6 @@ website menggunakan HTML, CSS, Laravel dan React.
 
 <a href="/profile">Lihat Profil</a>
 
-<a href="/project">Project Saya</a>
-
 </div>
 
 </section>
@@ -271,7 +269,7 @@ website menggunakan HTML, CSS, Laravel dan React.
 
 <div class="box">
 
-<h2>5</h2>
+<h2>5+</h2>
 
 <p>Skill</p>
 
@@ -279,7 +277,7 @@ website menggunakan HTML, CSS, Laravel dan React.
 
 <div class="box">
 
-<h2>2025</h2>
+<h2>2024</h2>
 
 <p>Mulai Belajar</p>
 

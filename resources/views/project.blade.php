@@ -87,6 +87,51 @@ nav ul li a:hover{
 
 }
 
+/*================ BACK BUTTON ================*/
+
+.back{
+    position:absolute;
+    top:140px;
+    left:80px;
+}
+.back a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:rgba(30,144,255,.2);
+
+    border:1px solid rgba(30,144,255,.5);
+
+    backdrop-filter:blur(10px);
+
+    padding:12px 24px;
+
+    border-radius:12px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.back a:hover{
+
+    background:#1E90FF;
+
+    transform:translateX(-5px);
+
+    box-shadow:0 8px 20px rgba(30,144,255,.4);
+
+}
+
 /*================ CONTENT ================*/
 
 .container{
@@ -261,11 +306,21 @@ PORTO<span>FOLIO</span>
 
 <div class="container">
 
+<div class="back">
+
+    <a href="/profile">← Kembali ke Profil</a>
+
+</div>
+
 <div class="title">
 
 <h1>Project Saya</h1>
 
 <p>Beberapa project yang pernah saya kerjakan.</p>
+
+</div>
+
+
 
 </div>
 
