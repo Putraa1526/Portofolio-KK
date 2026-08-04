@@ -18,7 +18,7 @@ body{
 
     background:
     linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
-    url('{{ asset('images/background.jpg') }}');
+    url('{{ asset('images/gengmot.png') }}');
 
     background-size:cover;
     background-position:center;
